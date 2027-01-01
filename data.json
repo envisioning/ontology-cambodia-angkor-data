@@ -1808,7 +1808,7 @@
       "canonical_title": "Digital Twin Water Networks",
       "canonical_summary": "Virtual water networks simulating real-time flow, pressure, and failures",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46",
@@ -3781,6 +3781,8 @@
         "caption": "Short context windows keep the conversation fluid across languages, without relying on a human interpreter."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The pipeline uses speech recognition to turn spoken words into text, then machine translation to render them in another language. A cloned voice speaks the translation with the speaker's vocal tone, rhythm and emotion. At the same time, a generative model adjusts the face so the lips follow the new audio.",
         "Broadcasts, meetings and online videos can reach speakers of other languages without a human interpreter. The limit comes from working live: to keep delay low, the system translates short stretches of speech with little surrounding context."
       ],
@@ -3867,6 +3869,8 @@
         "caption": "Each eye gets its own image, and this stereoscopic view helps create a sense of being inside a computer-generated world."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use in the United States: 23% of U.S. adults.",
+        "No record yet: Cost.",
         "The headset tracks the position and turn of the head and redraws the scene to match, so virtual objects seem to stay in place. Each eye gets its own image, which creates depth. Hand tracking or controllers let the wearer act on objects, and spatial audio places sounds around them.",
         "Virtual reality lets people play, train, review designs or receive therapy in places that would be costly, risky or impossible to visit. The eyes focus on a screen at one distance while aiming at objects that seem nearer or farther, which can tire them."
       ],
@@ -4123,6 +4127,8 @@
         "caption": "The glasses blend digital content into the captured view using a live spatial map, then show the result on internal displays."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Dependencies.",
         "Cameras, depth sensors and motion sensors on passthrough glasses feed a live spatial map of the room. The device blends digital content into the camera view and anchors it to places and surfaces, so virtual objects can appear behind real ones. Hand gestures, eye tracking and voice commands control the content.",
         "The glasses tie digital content to the physical world, for tasks such as viewing anatomy or planning surgery. Unlike see-through optics, they redraw the wearer's view on screens. That redrawn view falls short of natural vision and degrades in low light."
       ],
@@ -4209,6 +4215,8 @@
         "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 46 floating homes.",
+        "No record yet: Fiction, Dependencies.",
         "A floating home rests on a base that holds its weight on water, such as a pontoon platform or a set of steel drums. Anchors or guide posts keep it in position while the water level changes. The house above is often built from ordinary materials such as timber and steel.",
         "Floating homes give cities a way to live with floods and rising seas, using waterfront space where a fixed house would be at risk. The limit comes from movement: utility lines and shore connections must cope with a house that shifts with the water."
       ],
@@ -4295,6 +4303,8 @@
         "caption": "Travellers support conservation by booking verified, community-owned experiences, with no separate donation to arrange."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The marketplace screens each offer through its own verification or outside certification before travelers can book it. It tracks measures such as local jobs, carbon footprint per booking and money reaching the community. A share of the platform's fee goes automatically to restoration projects.",
         "The aim is to steer bookings toward locally owned guesthouses, family-run tour operators and community-managed nature experiences, whereas conventional booking systems mainly optimize for price and convenience. Travelers can also support conservation without arranging a separate donation."
       ],
@@ -4339,6 +4349,8 @@
         "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Virtual visits reach a headset as 360° video or as a digital replica of the site, built with photogrammetry and laser scanning. In a telepresence visit, the person instead controls a robot at the destination, looking around and moving through the place. Spatial audio and haptic feedback can add sound and touch.",
         "The purpose is to open museums, heritage sites and natural parks to people who do not travel there. It can also spare fragile places some of the wear that visitors cause."
       ],
@@ -4405,6 +4417,8 @@
         "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The digital twin takes in data from sensors and network equipment to track traffic and the health of components. Its models capture both how the parts are connected and how they behave over time. Machine learning studies past data to predict failures and suggest better routes for traffic.",
         "Operators use it to try a proposed change in simulation before touching the real network, so a mistake there does not cause an outage. It also supports maintenance ahead of failures and automated repair of faults."
       ],
@@ -4531,6 +4545,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -4637,6 +4653,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -4933,6 +4952,8 @@
         "caption": "Teams can explore more design options and see their trade-offs before anything is built."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "Planners enter constraints and goals, such as density, sunlight hours, building heights, green space and walking distance to transit. Machine learning models trained on existing urban environments work with parametric rules and optimization algorithms to arrange roads, land uses and buildings. The system returns many candidate layouts that can be compared.",
         "Design teams use it to explore far more options than they could draw by hand, and to catch costly flaws before construction. Visualizing the trade-offs between layouts also gives residents something concrete to discuss."
       ],
@@ -5009,6 +5030,9 @@
         "caption": "Operators get measurable engagement, which helps them show community value beyond physical amenities."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "The platform brings an event calendar, interest groups and message channels into one app. Property managers post announcements, organize activities and collect feedback through it. Some versions use algorithms to suggest which residents might connect, and add game-like rewards to encourage them to take part.",
         "Its job is to reduce isolation in dense housing by giving neighbors a reason and a place to meet. Operators also get a measure of how many residents take part, beyond what physical amenities show."
       ],
@@ -5050,6 +5074,8 @@
     "tech:cross-border-instant-payment-links-8bcb1f67-18b6-4464-aa4f-e9ea459bd499": {
       "level": 8,
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "An interlinking arrangement joins two or more fast payment systems, each of which moves money between accounts within seconds inside one country. Banks and payment providers can then transact across the link without joining the same system. Systems connect in pairs, or each connects once to a shared platform. Shoppers often pay by scanning a QR code.",
         "Such links let travelers, shops and families pay across borders with fewer intermediaries, such as the correspondent banks that relay money abroad. A link helps only on the routes it covers. It also spans separate legal systems, so operators must agree on ownership, oversight and risk management."
       ],
@@ -5104,6 +5130,8 @@
         "caption": "Tracking redraws the graphics as the head moves, so a digital object stays in place in the room."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Adoption.",
         "A phone, tablet or headset captures the surroundings or lets the wearer see through clear optics. Augmented reality software tracks the device's position and maps nearby surfaces. It then draws 3D objects or labels in matching places and redraws them as the viewer moves, so they appear to stay put in the room.",
         "The overlay puts information where it is needed, such as assembly instructions on a machine or anatomy on a patient during surgery. For see-through glasses, the design forces trade-offs between field of view, outdoor brightness, battery life and weight."
       ],
@@ -5420,6 +5448,8 @@
         "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
         "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
       ],
@@ -5546,6 +5576,8 @@
         "caption": "Researchers, travelers and tourism operators can draw on authenticated content, with a route to sharing revenue with the community."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The archive takes in oral histories and traditional performances as audio and video recordings, alongside images processed by photogrammetry. Contributions from community members are organized into structured records, and spatial mapping links each practice to its place. Machine learning can transcribe and analyze speech, including endangered dialects. The community curates the collection and sets the terms of access.",
         "The aim is to keep living knowledge available to younger generations while its holders decide what to share. Unlike an ordinary collection, the archive can attach cultural protocols to material and keep community accounts beside institutional ones. Researchers and visitors can draw on authenticated content."
       ],
@@ -5573,13 +5605,15 @@
       ]
     },
     "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 7,
+      "level": 8,
       "explainer": "digital-twin-water-networks",
       "explainer_text": {
         "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
         "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
         "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
       ],
@@ -5633,6 +5667,16 @@
             "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
             "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011",
+          "event": "Innovyze introduces IWLive, a commercial product for water distribution control rooms that runs hydraulic simulations fed by SCADA telemetry and warns operators of predicted network problems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wateronline.com/doc/innovyze-launches-new-product-and-new-name-0001",
+            "title": "Innovyze Launches New Product And New Name At Asia Pacific Conference"
+          }
         }
       ],
       "forecasts": [
@@ -5666,6 +5710,8 @@
         "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
         "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
       ],
@@ -5852,6 +5898,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -5928,6 +5976,8 @@
         "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A participation platform puts planning documents online as interactive maps or 3D models, often built on geographic information systems. Residents explore a proposal, then respond through surveys, comments or discussion features. Planners receive these contributions as a documented record of community priorities. Some versions link to a digital twin of the city to show effects on traffic, sunlight or green space.",
         "These platforms let people take part at times and in formats that suit them, and help planners spot concerns early. Their built-in limit is the online channel itself: residents without digital access are left out, so the comments may not represent the whole community."
       ],
@@ -5992,6 +6042,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -6078,6 +6130,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6146,374 +6200,6 @@
         }
       ]
     },
-    "tech:robotic-drilling-rigs-3b29c274-324f-4bd9-8bf7-7733729d1de9": {
-      "level": 8,
-      "explainer": "robotic-drilling-rigs",
-      "explainer_text": {
-        "headline": "Robotics and computer vision handle work on the rig floor, so fewer people stand near the drilling.",
-        "caption": "Exposure to the hazardous zone falls, though many advances still automate single parts, such as pipe feeding, rather than the whole rig."
-      },
-      "description": [
-        "Cameras watch the rig floor, where computer vision locates the pipes and detects the hazardous zone around them. Robotic machinery then does work such as feeding pipe and connecting one length to the next. For example, a camera can measure the height of a pipe joint and move the wrenching machine into position. Some rigs automate only single steps of this sequence.",
-        "The job of this automation is to move people out of the most dangerous area and to cut manual work, with precise control of repeated handling steps."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1975-02-06",
-          "event": "A US patent application described a computer-controlled pipe handling system in which a digital computer runs hydraulic racker arms on a drilling rig. It is an early form of automated rig-floor handling, without computer vision.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US4042123A/en",
-            "title": "US4042123A - Automated pipe handling system"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010",
-          "event": "Robotic Drilling Systems (then Seabed Rig) ran trials of its drill floor robot in 2010. The findings covered electric control and operator intervention.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.offshore-mag.com/drilling-completion/article/16758411/automated-drilling-gains-momentum-in-offshore-operations",
-            "title": "Automated drilling gains momentum in offshore operations"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2015",
-          "event": "Robotic Drilling Systems installed a drill floor robot at the Ullrigg test rig in Stavanger, where it ran for about two years; the full four-robot system was shown in Sandnes in 2016.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://investinor.no/en/?p=4056",
-            "title": "Investinor: Robotic Drilling Systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021",
-          "event": "Nabors' Pace-R801, billed as the first fully automated land rig with Canrig robotics, drilled its first well in the Permian Basin and a first well on an ExxonMobil pad by 18 October 2021.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://jpt.spe.org/a-robot-takes-over-the-drilling-floor",
-            "title": "Drilling automation: A robot takes over the drilling floor"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-09",
-          "event": "H&P placed an initial order with NOV for the ATOM RTX robotic rig floor package, which NOV launched in 2022; Precision Drilling's system went live in the field in Q1 2024.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://drillingcontractor.org/advanced-robotics-enable-revolution-on-the-rig-floor-74442",
-            "title": "Advanced robotics enable revolution on the rig floor"
-          }
-        }
-      ]
-    },
-    "tech:ai-assisted-live-translation-603d732d-503a-4f85-b388-79d03db290eb": {
-      "level": 7,
-      "explainer": "ai-assisted-live-translation",
-      "explainer_text": {
-        "headline": "The words change language while the speaker's voice is carried across.",
-        "caption": "Listeners hear translated speech that keeps the original tone and pacing, and on video the mouth is redrawn to match the new sounds."
-      },
-      "description": [
-        "Speech recognition picks out the words in the incoming audio, and machine translation renders them in the target language. A cloned voice speaks the result with the original tone and pacing. When video is available, the system reshapes the speaker's lips to match the new sounds.",
-        "The job is to let one speaker reach audiences in several languages without human interpreters, for example in broadcasts, conferences and webinars."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1947-03-04",
-          "event": "Warren Weaver wrote to Norbert Wiener and raised the idea that a computer could be designed to translate between languages. This concerns text translation, the core principle before any speech application.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://historyofinformation.com/detail.php?id=2990",
-            "title": "Warren Weaver Suggests Applying Cryptanalysis Techniques to Translation"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1983",
-          "event": "NEC showed speech translation (an interpreting telephone) as a concept exhibit at ITU Telecom '83 in Geneva. This formulated the application with no tested system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Speech_translation",
-            "title": "Speech translation (History section)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2012-11",
-          "event": "Microsoft Research head Rick Rashid demonstrated live English-to-Mandarin speech translation on stage, with synthesis that personalised the output to sound like his own voice (about 3 s delay per press reports).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/translator/blog/2012/11/12/breakthroughs-in-translating-speech-from-our-research-teams",
-            "title": "Breakthroughs in translating speech from our research teams"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2023-11-30",
-          "event": "Meta released the Seamless system: SeamlessStreaming (about 2 s latency) and SeamlessExpressive (keeps vocal style and prosody), with a public demo of the full prototype.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ai.meta.com/blog/seamless-communication/",
-            "title": "Seamless Communication"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-05-20",
-          "event": "Google began a beta of real-time speech translation in Google Meet for consumer AI subscribers. The translated audio keeps the speaker's voice, tone and expression.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/2025/05/20/google-meet-is-getting-real-time-speech-translation",
-            "title": "Google Meet is getting real-time speech translation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 1999,
-          "statement": "Listening machines can also translate what is being said into another language in real time, so they are commonly used by hearing people as well.",
-          "verdict": "partial",
-          "about": {
-            "title": "Real-time language translation",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-1999-055"
-        },
-        {
-          "year": 2005,
-          "statement": "We’ll have real-time translation of foreign languages, essentially subtitles on the world.",
-          "verdict": "partial",
-          "about": {
-            "title": "Real-time translation",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-2005-008"
-        }
-      ]
-    },
-    "tech:hyperspectral-imaging-drones-1d49cc50-9d86-4f9e-bef5-769bf603743a": {
-      "level": 7,
-      "explainer": "hyperspectral-imaging-drones",
-      "explainer_text": {
-        "headline": "A hyperspectral drone splits reflected light into hundreds of narrow bands to tell materials apart.",
-        "caption": "Each patch of ground gets its own spectral profile, so explorers can map alteration zones that may indicate mineralization."
-      },
-      "description": [
-        "The drone flies its hyperspectral sensor over an area and records reflected light in visible, near-infrared and shortwave-infrared bands. Each patch of ground gets a spectral profile, which software matches to minerals, chemical compounds or material conditions. Onboard processing can turn these profiles into mineral maps during the flight.",
-        "Such surveys help locate alteration zones that may point to mineral deposits, and check vegetation and acid drainage around mines. Their maps show much finer detail than satellite imagery."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1985-06",
-          "event": "Goetz, Vane, Solomon and Rock reported imaging spectrometry (100 to 200 contiguous narrow bands) as a technique for Earth remote sensing from aircraft and spacecraft.",
-          "confidence": "low",
-          "source": {
-            "url": "https://scilit.com/publications/cddc88d46c2e3baf93ddf2bd9dc4af2e",
-            "title": "Imaging Spectrometry for Earth Remote Sensing"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2009",
-          "event": "VTT described a miniaturized piezo-actuated Fabry-Perot hyperspectral imager designed for light UAV platforms, with test flights planned for September 2009.",
-          "confidence": "low",
-          "source": {
-            "url": "https://sarjaweb.vtt.fi/julkaisut/muut/2009/Saari_Nordic_remote_sensing_days2009.pdf",
-            "title": "New Hyperspectral Imager for Light Weight UAVs – First test flight results (Saari et al.)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2017-01",
-          "event": "HZDR Freiberg flew a Rikola hyperspectral camera on a hexacopter over the Riotinto gossan (Spain) and matched drone spectra to field spectra, reported as the first proof that drone-borne HSI works for geology.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2072-4292/9/1/88/htm",
-            "title": "The Need for Accurate Geometric and Radiometric Corrections of Drone-Borne Hyperspectral Data for Mineral Exploration: MEPHySTo"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-03",
-          "event": "HZDR Freiberg flew a Rikola camera on a hexacopter over the Litov tailing (Sokolov) in four campaigns in 2016 and mapped jarosite and goethite as acid mine drainage indicators, checked with ground spectra, XRF and pH.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2072-4292/10/3/385",
-            "title": "Drone-Borne Hyperspectral Monitoring of Acid Mine Drainage: An Example from the Sokolov Lignite District"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2018-08",
-          "event": "Kirsch et al. flew a Senop Rikola VNIR imager on a hexacopter at the Naundorf quarry (Freiberg), combined with ground VNIR-SWIR scans, for lithology and alteration mapping in a mining district.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://mdpi.com/2072-4292/10/9/1366",
-            "title": "Integration of Terrestrial and Drone-Borne Hyperspectral and Photogrammetric Sensing Methods for Exploration Mapping and Mining Monitoring"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2022-02",
-          "event": "Darling Geomatics, with NEO HySpex sensors on a Black Square heavy-lift drone, ran a hyperspectral and LiDAR demonstration for Excelsior Mining Corp at an Arizona copper mine and delivered a mineral map of the mine face.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://darlingltd.com/case-studies/mining-lidar-hyperspectral-case-study/",
-            "title": "Mining LiDAR Hyperspectral Imaging Case Study"
-          }
-        }
-      ]
-    },
-    "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b": {
-      "level": 3,
-      "explainer": "behavioral-digital-twins",
-      "explainer_text": {
-        "headline": "A behavioral twin learns from live data, then tries a change on virtual people first.",
-        "caption": "Planners can explore how routines might shift before they commit significant resources."
-      },
-      "description": [
-        "A behavioral digital twin takes in streams such as location traces, social media activity and transit use. Machine learning finds routines, preferences and social patterns in this data. The resulting virtual population is then run in a simulation to estimate how people respond when their surroundings or circumstances change.",
-        "Planners and service designers use it to try a change to transit, public space or a cultural event on the model before committing resources. Unlike a static demographic profile, the twin changes as the behavior it copies changes."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2008-06",
-          "event": "González, Hidalgo and Barabási report from 100,000 mobile-phone users that individual human trajectories are highly regular and return to a few places, a basic principle for modelling individual movement behavior.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/0806.1256",
-            "title": "Understanding individual human mobility patterns"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2009-02-01",
-          "event": "The EU FP7 project SOCIONICAL starts. Its design is to model, predict and simulate how people behave and react in large socio-technical systems, with large simulations driven by real-life data, applied to transport and emergency scenarios.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/231288",
-            "title": "SOCIONICAL project fact sheet, CORDIS project 231288"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2009-04",
-          "event": "Eagle and Pentland build per-person behavior models (eigenbehaviors) from 9 months of phone data of 100 people. They predict the rest of a day's behavior with 79% accuracy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://dspace.mit.edu/handle/1721.1/49446",
-            "title": "Eigenbehaviors: Identifying Structure in Routine"
-          }
-        }
-      ]
-    },
-    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
-      "level": 8,
-      "explainer": "tourism-risk-intelligence-platforms",
-      "explainer_text": {
-        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
-        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
-      },
-      "description": [
-        "A tourism risk intelligence platform collects feeds such as disease surveillance, satellite weather, crime figures and transport disruptions. Language processing reads news, social media and official advisories in many languages. Machine learning links related risk factors and rates the threat at each location, which a mapping system places geographically.",
-        "Travel teams use the ratings to reroute trips, start evacuations or warn travelers nearby. Unlike an occasional government advisory, the assessment changes as a threat develops."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-07-19",
-          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6842737B1/en",
-            "title": "US6842737B1 - Travel information method and associated system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-03-13",
-          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
-            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
-          }
-        }
-      ]
-    },
-    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
-      "level": 7,
-      "explainer": "digital-destination-twins",
-      "explainer_text": {
-        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
-        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
-      },
-      "description": [
-        "The twin joins a 3D model of a city or region with data from sensors, mobile devices and social media. Mapping software, computer vision and machine learning turn these inputs into a view of visitor movements, infrastructure use and environmental conditions. Planners then change something in the model, such as an attraction's opening hours, and simulate the effect.",
-        "It is meant to help destination managers spot bottlenecks and spread visitors more evenly. A plan to redirect people can be tried on the replica before it reaches the streets."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1974-11",
-          "event": "Smith and Krutilla published a simulation model of visitor use in low-density recreation areas, an early form of simulating visitor flows to manage a destination. It was applied to the Spanish Peaks area.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ideas.repec.org/a/eee/jeeman/v1y1974i3p187-201.html",
-            "title": "A simulation model for the management of low density recreational areas"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2021-07",
-          "event": "Researchers tracked visitors at Galleria Borghese with Bluetooth beacons, built a visitor-flow simulator from the data, and used it to test higher daily visitor numbers under new entrance and ticketing management.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2006.16830",
-            "title": null
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2022-07-29",
-          "event": "Interreg Europe published the University of Florence DISIT Lab's Snap4City digital twin as a good practice for managing high tourist flows around heritage sites, with people-flow data and what-if dashboards.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.interregeurope.eu/good-practices/the-smart-cultural-city-to-leverage-the-heritage-the-digital-twin-experience",
-            "title": "The Smart Cultural City to leverage the Heritage: the Digital Twin experience"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2024-03-07",
-          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
-            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        }
-      ]
-    },
     "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
       "level": 9,
       "explainer": "hyperspectral-imaging",
@@ -6522,6 +6208,8 @@
         "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A hyperspectral sensor splits light from a scene into narrow wavelength bands, from visible to shortwave infrared, and builds a spectrum for each pixel. Every material absorbs and reflects light in its own way. Software reads these signatures to classify minerals, plant stress, plastics, gases or biological tissue.",
         "The method identifies what things are made of without physical samples, using detail that a three-band color camera averages away. Because every pixel carries a full spectrum, the data volume is large, and the readings need careful calibration."
       ],
@@ -6606,6 +6294,8 @@
         "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The cameras of a rig photograph the subject from many angles at once. Software matches feature points between the overlapping images to work out where each view was taken from. It then estimates depth for every view, fuses those depth maps into a surface model and colors the surface from the photos.",
         "Such rigs serve to make digital doubles of actors, costumes, sets and props that match the originals inside a game engine or virtual production."
       ],
@@ -6662,89 +6352,79 @@
         }
       ]
     },
-    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
+    "tech:hyperspectral-imaging-drones-1d49cc50-9d86-4f9e-bef5-769bf603743a": {
       "level": 7,
-      "explainer": "accessible-tourism-assistants",
+      "explainer": "hyperspectral-imaging-drones",
       "explainer_text": {
-        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
-        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
+        "headline": "A hyperspectral drone splits reflected light into hundreds of narrow bands to tell materials apart.",
+        "caption": "Each patch of ground gets its own spectral profile, so explorers can map alteration zones that may indicate mineralization."
       },
       "description": [
-        "The assistant keeps records of features such as entrance widths, elevators, tactile paving, audio signals and quiet spaces. These come from traveler reports, venue details and live sensors, and computer vision can analyze physical spaces. Software matches the records to a traveler's stated needs and answers questions in everyday language. When something such as an elevator fails, it sends an alert and suggests another route.",
-        "Such assistants support a journey from early research to finding the way on site. Unlike general travel guides, they aim to say whether a particular place or route suits a particular person."
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "The drone flies its hyperspectral sensor over an area and records reflected light in visible, near-infrared and shortwave-infrared bands. Each patch of ground gets a spectral profile, which software matches to minerals, chemical compounds or material conditions. Onboard processing can turn these profiles into mineral maps during the flight.",
+        "Such surveys help locate alteration zones that may point to mineral deposits, and check vegetation and acid drainage around mines. Their maps show much finer detail than satellite imagery."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
+          "reached_on": "1985-06",
+          "event": "Goetz, Vane, Solomon and Rock reported imaging spectrometry (100 to 200 contiguous narrow bands) as a technique for Earth remote sensing from aircraft and spacecraft.",
           "confidence": "low",
           "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
+            "url": "https://scilit.com/publications/cddc88d46c2e3baf93ddf2bd9dc4af2e",
+            "title": "Imaging Spectrometry for Earth Remote Sensing"
           }
         },
         {
           "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
+          "reached_on": "2009",
+          "event": "VTT described a miniaturized piezo-actuated Fabry-Perot hyperspectral imager designed for light UAV platforms, with test flights planned for September 2009.",
+          "confidence": "low",
           "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
+            "url": "https://sarjaweb.vtt.fi/julkaisut/muut/2009/Saari_Nordic_remote_sensing_days2009.pdf",
+            "title": "New Hyperspectral Imager for Light Weight UAVs – First test flight results (Saari et al.)"
           }
         },
         {
           "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "reached_on": "2017-01",
+          "event": "HZDR Freiberg flew a Rikola hyperspectral camera on a hexacopter over the Riotinto gossan (Spain) and matched drone spectra to field spectra, reported as the first proof that drone-borne HSI works for geology.",
           "confidence": "medium",
           "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2025-09",
-          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.arxiv.org/abs/2509.07220",
-            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
+            "url": "https://www.mdpi.com/2072-4292/9/1/88/htm",
+            "title": "The Need for Accurate Geometric and Radiometric Corrections of Drone-Borne Hyperspectral Data for Mineral Exploration: MEPHySTo"
           }
         },
         {
           "level": 5,
-          "reached_on": "2025-11-25",
-          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
+          "reached_on": "2018-03",
+          "event": "HZDR Freiberg flew a Rikola camera on a hexacopter over the Litov tailing (Sokolov) in four campaigns in 2016 and mapped jarosite and goethite as acid mine drainage indicators, checked with ground spectra, XRF and pH.",
           "confidence": "medium",
           "source": {
-            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
-            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
+            "url": "https://www.mdpi.com/2072-4292/10/3/385",
+            "title": "Drone-Borne Hyperspectral Monitoring of Acid Mine Drainage: An Example from the Sokolov Lignite District"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2018-08",
+          "event": "Kirsch et al. flew a Senop Rikola VNIR imager on a hexacopter at the Naundorf quarry (Freiberg), combined with ground VNIR-SWIR scans, for lithology and alteration mapping in a mining district.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://mdpi.com/2072-4292/10/9/1366",
+            "title": "Integration of Terrestrial and Drone-Borne Hyperspectral and Photogrammetric Sensing Methods for Exploration Mapping and Mining Monitoring"
           }
         },
         {
           "level": 7,
-          "reached_on": "2026-02-18",
-          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
+          "reached_on": "2022-02",
+          "event": "Darling Geomatics, with NEO HySpex sensors on a Black Square heavy-lift drone, ran a hyperspectral and LiDAR demonstration for Excelsior Mining Corp at an Arizona copper mine and delivered a mineral map of the mine face.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
-            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
+            "url": "https://darlingltd.com/case-studies/mining-lidar-hyperspectral-case-study/",
+            "title": "Mining LiDAR Hyperspectral Imaging Case Study"
           }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
-          "verdict": null,
-          "about": {
-            "title": "AI-Empowered People",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
         }
       ]
     },
@@ -6756,6 +6436,8 @@
         "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
       },
       "description": [
+        "It is fully proven, and it is the standard choice in the United States.",
+        "No record yet: Cost, Barriers, Fiction.",
         "A LiDAR unit emits laser light, often steered by a scanner, and a detector catches what surfaces reflect back. The travel time or phase shift of each return gives the distance to one point. Millions of such measurements form a point cloud. A positioning receiver can record where they were taken.",
         "LiDAR maps terrain, forests, cities and infrastructure, and helps vehicles and robots locate obstacles by measuring depth directly. Its limits come from light itself: hidden surfaces return no points, fog and snow weaken the beam, and eye safety caps laser power."
       ],
@@ -6854,6 +6536,94 @@
         }
       ]
     },
+    "tech:ai-assisted-live-translation-603d732d-503a-4f85-b388-79d03db290eb": {
+      "level": 7,
+      "explainer": "ai-assisted-live-translation",
+      "explainer_text": {
+        "headline": "The words change language while the speaker's voice is carried across.",
+        "caption": "Listeners hear translated speech that keeps the original tone and pacing, and on video the mouth is redrawn to match the new sounds."
+      },
+      "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage: 30,000,000 users.",
+        "No record yet: Barriers, Dependencies.",
+        "Speech recognition picks out the words in the incoming audio, and machine translation renders them in the target language. A cloned voice speaks the result with the original tone and pacing. When video is available, the system reshapes the speaker's lips to match the new sounds.",
+        "The job is to let one speaker reach audiences in several languages without human interpreters, for example in broadcasts, conferences and webinars."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1947-03-04",
+          "event": "Warren Weaver wrote to Norbert Wiener and raised the idea that a computer could be designed to translate between languages. This concerns text translation, the core principle before any speech application.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://historyofinformation.com/detail.php?id=2990",
+            "title": "Warren Weaver Suggests Applying Cryptanalysis Techniques to Translation"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1983",
+          "event": "NEC showed speech translation (an interpreting telephone) as a concept exhibit at ITU Telecom '83 in Geneva. This formulated the application with no tested system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Speech_translation",
+            "title": "Speech translation (History section)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2012-11",
+          "event": "Microsoft Research head Rick Rashid demonstrated live English-to-Mandarin speech translation on stage, with synthesis that personalised the output to sound like his own voice (about 3 s delay per press reports).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/translator/blog/2012/11/12/breakthroughs-in-translating-speech-from-our-research-teams",
+            "title": "Breakthroughs in translating speech from our research teams"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2023-11-30",
+          "event": "Meta released the Seamless system: SeamlessStreaming (about 2 s latency) and SeamlessExpressive (keeps vocal style and prosody), with a public demo of the full prototype.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ai.meta.com/blog/seamless-communication/",
+            "title": "Seamless Communication"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-05-20",
+          "event": "Google began a beta of real-time speech translation in Google Meet for consumer AI subscribers. The translated audio keeps the speaker's voice, tone and expression.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/2025/05/20/google-meet-is-getting-real-time-speech-translation",
+            "title": "Google Meet is getting real-time speech translation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1999,
+          "statement": "Listening machines can also translate what is being said into another language in real time, so they are commonly used by hearing people as well.",
+          "verdict": "partial",
+          "about": {
+            "title": "Real-time language translation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-1999-055"
+        },
+        {
+          "year": 2005,
+          "statement": "We’ll have real-time translation of foreign languages, essentially subtitles on the world.",
+          "verdict": "partial",
+          "about": {
+            "title": "Real-time translation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/kurzweil-2005-008"
+        }
+      ]
+    },
     "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
       "level": 9,
       "explainer": "volumetric-capture-studios",
@@ -6862,6 +6632,8 @@
         "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Hundreds of calibrated color and depth cameras record the performer under synchronized lighting. Software combines the video feeds into a 3D reconstruction, built from small volume cells or soft points called Gaussian splats. The result can be fitted to a digital skeleton and exported to a game engine. Some studios also record motion sensors and audio.",
         "Games, extended reality and film can reuse a real performance, including poses, cloth folds and facial detail, without building the character by hand. Recording every angle has a price in data, since the captured files are very large."
       ],
@@ -6969,6 +6741,327 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
         }
       ]
+    },
+    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
+      "level": 8,
+      "explainer": "tourism-risk-intelligence-platforms",
+      "explainer_text": {
+        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
+        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "A tourism risk intelligence platform collects feeds such as disease surveillance, satellite weather, crime figures and transport disruptions. Language processing reads news, social media and official advisories in many languages. Machine learning links related risk factors and rates the threat at each location, which a mapping system places geographically.",
+        "Travel teams use the ratings to reroute trips, start evacuations or warn travelers nearby. Unlike an occasional government advisory, the assessment changes as a threat develops."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-07-19",
+          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6842737B1/en",
+            "title": "US6842737B1 - Travel information method and associated system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-03-13",
+          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
+            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
+          }
+        }
+      ]
+    },
+    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
+      "level": 7,
+      "explainer": "digital-destination-twins",
+      "explainer_text": {
+        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
+        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "The twin joins a 3D model of a city or region with data from sensors, mobile devices and social media. Mapping software, computer vision and machine learning turn these inputs into a view of visitor movements, infrastructure use and environmental conditions. Planners then change something in the model, such as an attraction's opening hours, and simulate the effect.",
+        "It is meant to help destination managers spot bottlenecks and spread visitors more evenly. A plan to redirect people can be tried on the replica before it reaches the streets."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1974-11",
+          "event": "Smith and Krutilla published a simulation model of visitor use in low-density recreation areas, an early form of simulating visitor flows to manage a destination. It was applied to the Spanish Peaks area.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/eee/jeeman/v1y1974i3p187-201.html",
+            "title": "A simulation model for the management of low density recreational areas"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2021-07",
+          "event": "Researchers tracked visitors at Galleria Borghese with Bluetooth beacons, built a visitor-flow simulator from the data, and used it to test higher daily visitor numbers under new entrance and ticketing management.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2006.16830",
+            "title": null
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2022-07-29",
+          "event": "Interreg Europe published the University of Florence DISIT Lab's Snap4City digital twin as a good practice for managing high tourist flows around heritage sites, with people-flow data and what-if dashboards.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.interregeurope.eu/good-practices/the-smart-cultural-city-to-leverage-the-heritage-the-digital-twin-experience",
+            "title": "The Smart Cultural City to leverage the Heritage: the Digital Twin experience"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-03-07",
+          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
+            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        }
+      ]
+    },
+    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
+      "level": 7,
+      "explainer": "accessible-tourism-assistants",
+      "explainer_text": {
+        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
+        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "The assistant keeps records of features such as entrance widths, elevators, tactile paving, audio signals and quiet spaces. These come from traveler reports, venue details and live sensors, and computer vision can analyze physical spaces. Software matches the records to a traveler's stated needs and answers questions in everyday language. When something such as an elevator fails, it sends an alert and suggests another route.",
+        "Such assistants support a journey from early research to finding the way on site. Unlike general travel guides, they aim to say whether a particular place or route suits a particular person."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2002",
+          "event": "Beale and Briggs reported MAGUS, a GIS tool that helps wheelchair users plan routes around urban barriers. It drew on wheelchair users' knowledge of those barriers, and the project applied and tested it in Northampton, UK.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dl.gi.de/items/75b78fd4-ef26-4522-a567-f46d37e5202e/full",
+            "title": "A GIS-based Route Mapping Tool for Disabled Access in Urban Environments"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2025-09",
+          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.arxiv.org/abs/2509.07220",
+            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2025-11-25",
+          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
+            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-02-18",
+          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
+            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
+          "verdict": null,
+          "about": {
+            "title": "AI-Empowered People",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
+        }
+      ]
+    },
+    "tech:robotic-drilling-rigs-3b29c274-324f-4bd9-8bf7-7733729d1de9": {
+      "level": 8,
+      "explainer": "robotic-drilling-rigs",
+      "explainer_text": {
+        "headline": "Robotics and computer vision handle work on the rig floor, so fewer people stand near the drilling.",
+        "caption": "Exposure to the hazardous zone falls, though many advances still automate single parts, such as pipe feeding, rather than the whole rig."
+      },
+      "description": [
+        "It works in real use, and early adopters use it: 8.6% of active global rotary oil and gas drilling rigs.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Cameras watch the rig floor, where computer vision locates the pipes and detects the hazardous zone around them. Robotic machinery then does work such as feeding pipe and connecting one length to the next. For example, a camera can measure the height of a pipe joint and move the wrenching machine into position. Some rigs automate only single steps of this sequence.",
+        "The job of this automation is to move people out of the most dangerous area and to cut manual work, with precise control of repeated handling steps."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1975-02-06",
+          "event": "A US patent application described a computer-controlled pipe handling system in which a digital computer runs hydraulic racker arms on a drilling rig. It is an early form of automated rig-floor handling, without computer vision.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US4042123A/en",
+            "title": "US4042123A - Automated pipe handling system"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2010",
+          "event": "Robotic Drilling Systems (then Seabed Rig) ran trials of its drill floor robot in 2010. The findings covered electric control and operator intervention.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.offshore-mag.com/drilling-completion/article/16758411/automated-drilling-gains-momentum-in-offshore-operations",
+            "title": "Automated drilling gains momentum in offshore operations"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015",
+          "event": "Robotic Drilling Systems installed a drill floor robot at the Ullrigg test rig in Stavanger, where it ran for about two years; the full four-robot system was shown in Sandnes in 2016.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://investinor.no/en/?p=4056",
+            "title": "Investinor: Robotic Drilling Systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021",
+          "event": "Nabors' Pace-R801, billed as the first fully automated land rig with Canrig robotics, drilled its first well in the Permian Basin and a first well on an ExxonMobil pad by 18 October 2021.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://jpt.spe.org/a-robot-takes-over-the-drilling-floor",
+            "title": "Drilling automation: A robot takes over the drilling floor"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-09",
+          "event": "H&P placed an initial order with NOV for the ATOM RTX robotic rig floor package, which NOV launched in 2022; Precision Drilling's system went live in the field in Q1 2024.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://drillingcontractor.org/advanced-robotics-enable-revolution-on-the-rig-floor-74442",
+            "title": "Advanced robotics enable revolution on the rig floor"
+          }
+        }
+      ]
+    },
+    "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b": {
+      "level": 3,
+      "explainer": "behavioral-digital-twins",
+      "explainer_text": {
+        "headline": "A behavioral twin learns from live data, then tries a change on virtual people first.",
+        "caption": "Planners can explore how routines might shift before they commit significant resources."
+      },
+      "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "A behavioral digital twin takes in streams such as location traces, social media activity and transit use. Machine learning finds routines, preferences and social patterns in this data. The resulting virtual population is then run in a simulation to estimate how people respond when their surroundings or circumstances change.",
+        "Planners and service designers use it to try a change to transit, public space or a cultural event on the model before committing resources. Unlike a static demographic profile, the twin changes as the behavior it copies changes."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2008-06",
+          "event": "González, Hidalgo and Barabási report from 100,000 mobile-phone users that individual human trajectories are highly regular and return to a few places, a basic principle for modelling individual movement behavior.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/0806.1256",
+            "title": "Understanding individual human mobility patterns"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2009-02-01",
+          "event": "The EU FP7 project SOCIONICAL starts. Its design is to model, predict and simulate how people behave and react in large socio-technical systems, with large simulations driven by real-life data, applied to transport and emergency scenarios.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/231288",
+            "title": "SOCIONICAL project fact sheet, CORDIS project 231288"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2009-04",
+          "event": "Eagle and Pentland build per-person behavior models (eigenbehaviors) from 9 months of phone data of 100 people. They predict the rest of a day's behavior with 79% accuracy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dspace.mit.edu/handle/1721.1/49446",
+            "title": "Eigenbehaviors: Identifying Structure in Routine"
+          }
+        }
+      ]
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
+      },
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
+      },
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
